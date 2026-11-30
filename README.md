@@ -135,6 +135,6 @@ Open the local URL displayed by Vite in your browser.
 
 CollegeCart is developed as a collaborative academic project, with responsibilities divided across backend development, marketplace and order management, student interface, and vendor/admin interface.
 
-## 🎯 Project Objective
+## Project Objective
 
 To create a centralized campus-focused digital marketplace that makes everyday shopping and student-to-student trading more convenient through a unified platform.
